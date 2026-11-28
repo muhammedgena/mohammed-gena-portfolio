@@ -4,108 +4,130 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Mohammed Gena - Software Developer, Web Designer, Copywriter and Translator in Ethiopia.">
-<meta name="theme-color" content="#071b17">
-<title>Mohammed Gena | Professional Portfolio</title>
+<title>Mohammed Gena | Portfolio</title>
+<meta name="description" content="Mohammed Gena - Software Developer, Web Designer, Copywriter and Translator.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#071b17;color:white;line-height:1.7}
-header{background:#0b2922;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;position:sticky;top:0}
-.logo{font-size:21px;font-weight:bold;color:#42e6a4}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#42e6a4}
-.hero{min-height:75vh;display:flex;align-items:center;padding:80px 10%;background:linear-gradient(120deg,#071b17,#15513d)}
-.hero h1{font-size:clamp(38px,7vw,65px);line-height:1.2;margin:15px 0}
-.hero h1 span{color:#42e6a4}
-.hero h2{font-size:22px}
-.hero p{max-width:650px;color:#d0e4dc;margin:20px 0}
-.btn{display:inline-block;background:#42e6a4;color:#062219;padding:12px 23px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px 8px 8px 0}
-section{padding:70px 10%}
-h3.title{font-size:31px;color:#42e6a4;margin-bottom:20px}
-.about p{max-width:800px;color:#d0e4dc}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:25px}
-.card{background:#10352b;padding:24px;border:1px solid #245746;border-radius:12px}
-.card h3{color:#42e6a4;margin-bottom:10px}
-.card p{color:#d0e4dc;font-size:14px}
-#about,#contact{background:#0b2922}
-.contact a{color:#42e6a4;text-decoration:none}
-.contact p{margin:10px 0}
-footer{text-align:center;padding:25px;background:#061510;color:#b6ccc2;font-size:13px}
+body{font-family:Arial,sans-serif;background:#071b16;color:#f5fff9;line-height:1.7}
+header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#0b2920;position:sticky;top:0}
+.logo{font-size:23px;font-weight:bold;color:#55e6a5}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
+nav a:hover{color:#55e6a5}
+select{padding:8px;border-radius:7px;margin-left:12px}
+.hero{padding:90px 8%;text-align:center}
+.hero h1{font-size:46px;margin-bottom:12px}
+.hero h1 span{color:#55e6a5}
+.hero h2{color:#b9d9ca;font-size:23px;margin-bottom:18px}
+.hero p{max-width:650px;margin:auto;color:#c5d9ce}
+.btn{display:inline-block;background:#55e6a5;color:#06251a;padding:12px 23px;border-radius:8px;text-decoration:none;font-weight:bold;margin:20px 8px}
+.btn:hover{background:#fff}
+section{padding:55px 8%;max-width:1100px;margin:auto}
+h2.section-title{text-align:center;color:#55e6a5;font-size:30px;margin-bottom:25px}
+.card{background:#103328;padding:25px;border-radius:14px;margin:15px 0;border:1px solid #245443}
+.skills,.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px}
+.skill{text-align:center;background:#103328;padding:20px;border-radius:10px}
+.contact{text-align:center}
+.contact a{color:#55e6a5;text-decoration:none}
+footer{text-align:center;padding:25px;background:#0b2920;color:#b9d9ca}
 @media(max-width:650px){
-header{flex-direction:column}
-nav{justify-content:center}
-.hero{padding:60px 7%}
-section{padding:55px 7%}
+header{flex-direction:column;gap:12px}
+nav a{margin:5px;font-size:12px}
+.hero{padding:65px 6%}
+.hero h1{font-size:34px}
 }
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">MOHAMMED GENA</div>
 <nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#services">Services</a>
-<a href="#contact">Contact</a>
+<a href="#home" data-en="Home" data-om="Mana" data-am="መነሻ">Home</a>
+<a href="#about" data-en="About" data-om="Waa'ee Koo" data-am="ስለ እኔ">About</a>
+<a href="#services" data-en="Services" data-om="Tajaajila" data-am="አገልግሎቶች">Services</a>
+<a href="#contact" data-en="Contact" data-om="Na Quunnamaa" data-am="ያግኙኝ">Contact</a>
+<select id="language" onchange="changeLanguage()">
+<option value="en">English</option>
+<option value="om">Afaan Oromoo</option>
+<option value="am">አማርኛ</option>
+</select>
 </nav>
 </header>
 
-<main>
 <div class="hero" id="home">
-<div>
-<p>WELCOME TO MY PORTFOLIO</p>
-<h1>Hello, I'm <span>Mohammed Gena</span></h1>
-<h2>Software Developer | Web Designer | Copywriter</h2>
-<p>I create useful digital solutions, modern websites and professional content. I also provide translation between Afaan Oromoo, Amharic and English.</p>
-<a class="btn" href="#contact">Hire Me</a>
-<a class="btn" href="#services">My Services</a>
-</div>
+<h1 data-en="Hello, I'm" data-om="Akkam, ani" data-am="ሰላም፣ እኔ">Hello, I'm</h1>
+<h1><span>Mohammed Gena</span></h1>
+<h2 data-en="Software Developer | Web Designer | Copywriter"
+data-om="Software Developer | Web Designer | Barreessaa"
+data-am="ሶፍትዌር ገንቢ | ድረ-ገጽ ዲዛይነር | ጸሐፊ">
+Software Developer | Web Designer | Copywriter</h2>
+<p data-en="I create modern websites, useful digital solutions and professional content. I also provide translation services in Afaan Oromoo, Amharic and English."
+data-om="Website ammayyaa, furmaata dijitaalaa fi qabiyyee ogummaa qabu uuma. Afaan Oromoo, Amaariffaa fi Ingiliffa gidduutti hiikkaas nan kenna."
+data-am="ዘመናዊ ድረ-ገጾችን፣ ዲጂታል መፍትሄዎችን እና ሙያዊ ይዘቶችን እፈጥራለሁ። በኦሮምኛ፣ አማርኛ እና እንግሊዝኛ የትርጉም አገልግሎትም እሰጣለሁ።">
+I create modern websites, useful digital solutions and professional content.
+</p>
+<a class="btn" href="#contact" data-en="Hire Me" data-om="Na Qacaraa" data-am="ይቅጠሩኝ">Hire Me</a>
+<a class="btn" href="https://github.com/muhammedgena" target="_blank">GitHub</a>
 </div>
 
-<section class="about" id="about">
-<h3 class="title">About Me</h3>
-<p>I am Mohammed Gena, a passionate digital professional from Ethiopia. I work in software development, website design, copywriting, video editing and translation. My goal is to provide quality services and help businesses and individuals grow through technology and creativity.</p>
-</section>
-
-<section id="skills">
-<h3 class="title">My Skills</h3>
-<div class="grid">
-<div class="card"><h3>Software Development</h3><p>Building useful digital applications and solutions.</p></div>
-<div class="card"><h3>Web Design</h3><p>Modern and responsive website development.</p></div>
-<div class="card"><h3>Copywriting</h3><p>Creative advertising and professional content.</p></div>
-<div class="card"><h3>Translation</h3><p>Afaan Oromoo, Amharic and English.</p></div>
-<div class="card"><h3>Video Editing</h3><p>Creative and engaging video content.</p></div>
+<section id="about">
+<h2 class="section-title" data-en="About Me" data-om="Waa'ee Koo" data-am="ስለ እኔ">About Me</h2>
+<div class="card">
+<p data-en="My name is Mohammed Gena. I am a digital professional interested in technology, website development, design, writing and multilingual communication. My goal is to deliver quality work and help businesses grow."
+data-om="Maqaan koo Mohammed Gena. Teeknooloojii, ijaarsa website, dizaayinii, barreessuu fi qunnamtii afaanota hedduu irratti nan hojjedha. Kaayyoon koo hojii qulqullina qabu kennuu fi daldala guddisuuf gargaaruudha."
+data-am="ስሜ ሞሐመድ ገና ነው። በቴክኖሎጂ፣ በድረ-ገጽ ልማት፣ በዲዛይን፣ በጽሁፍ እና በብዙ ቋንቋዎች ግንኙነት ላይ እሰራለሁ።">
+My name is Mohammed Gena. I am a digital professional interested in technology, website development, design, writing and multilingual communication. My goal is to deliver quality work and help businesses grow.
+</p>
 </div>
 </section>
 
 <section id="services">
-<h3 class="title">My Services</h3>
-<div class="grid">
-<div class="card"><h3>Website Development</h3><p>Professional websites for businesses and individuals.</p></div>
-<div class="card"><h3>Content Writing</h3><p>Marketing content, advertisements and product descriptions.</p></div>
-<div class="card"><h3>Translation</h3><p>Accurate translation in three languages.</p></div>
-<div class="card"><h3>Video Editing</h3><p>Quality video editing for social media and businesses.</p></div>
+<h2 class="section-title" data-en="My Services" data-om="Tajaajiloota Koo" data-am="አገልግሎቶቼ">My Services</h2>
+<div class="services">
+<div class="card">💻 <h3>Software Development</h3><p>Web and digital solutions.</p></div>
+<div class="card">🌐 <h3>Web Design</h3><p>Modern, responsive websites.</p></div>
+<div class="card">✍️ <h3>Copywriting</h3><p>Professional content and writing.</p></div>
+<div class="card">🌍 <h3>Translation</h3><p>Afaan Oromoo, Amharic and English.</p></div>
 </div>
 </section>
 
-<section class="contact" id="contact">
-<h3 class="title">Let's Work Together</h3>
-<p>I am available for freelance projects and collaboration.</p>
+<section>
+<h2 class="section-title" data-en="My Skills" data-om="Dandeettii Koo" data-am="ችሎታዎቼ">My Skills</h2>
+<div class="skills">
+<div class="skill">Website Development</div>
+<div class="skill">HTML & CSS</div>
+<div class="skill">Web Design</div>
+<div class="skill">Copywriting</div>
+<div class="skill">Translation</div>
+<div class="skill">Digital Marketing</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title" data-en="Contact Me" data-om="Na Quunnamaa" data-am="ያግኙኝ">Contact Me</h2>
+<div class="card">
 <p>Email: <a href="mailto:mohammedgena@gmail.com">mohammedgena@gmail.com</a></p>
 <p>Phone: <a href="tel:+251712114999">+251 712 114 999</a></p>
-<p>Freelancer: <a href="https://www.freelancer.com/u/mohammed576">My Freelancer Profile</a></p>
-<p>GitHub: <a href="https://github.com/muhammedgena">My GitHub</a></p>
-<p>Location: Ethiopia</p>
-<a class="btn" href="mailto:mohammedgena@gmail.com">Send Me an Email</a>
+<p>Freelancer: <a href="https://www.freelancer.com/u/mohammed576" target="_blank">My Freelancer Profile</a></p>
+<p>Upwork: <a href="https://www.upwork.com/freelancers/~012a927af19f49" target="_blank">My Upwork Profile</a></p>
+<p>GitHub: <a href="https://github.com/muhammedgena" target="_blank">My GitHub</a></p>
+<a class="btn" href="https://wa.me/251712114999" target="_blank">WhatsApp Me</a>
+</div>
 </section>
-</main>
 
 <footer>
 <p>© 2026 Mohammed Gena. All Rights Reserved.</p>
-<p>Designed with passion in Ethiopia.</p>
+<p>Built with passion and creativity.</p>
 </footer>
+
+<script>
+function changeLanguage(){
+const lang=document.getElementById("language").value;
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+lang);
+});
+document.documentElement.lang=lang;
+}
+</script>
 </body>
 </html>

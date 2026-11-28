@@ -1,90 +1,135 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mohammed Gena - Professional Freelancer specializing in web development, copywriting, and translation.">
-  <title>Mohammed Gena | Professional Freelancer</title>
+  <meta name="description" content="Mohammed Gena — software developer, web designer, copywriter and freelance professional based in Ethiopia.">
+  <meta name="theme-color" content="#071b17">
+  <title>Mohammed Gena | Professional Portfolio</title>
   <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{font-family:Arial,sans-serif;background:#0b1220;color:#f8fafc;line-height:1.7}
-    header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#111c30;position:sticky;top:0}
-    .logo{font-size:24px;font-weight:bold;color:#38bdf8}
-    nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-    nav a:hover{color:#38bdf8}
-    section{padding:75px 8%}
-    .hero{min-height:75vh;display:flex;flex-direction:column;justify-content:center}
-    .tag{color:#38bdf8;font-weight:bold}
-    h1{font-size:clamp(38px,7vw,65px);line-height:1.15;margin:15px 0}
-    h2{font-size:32px;margin-bottom:20px;color:#38bdf8}
-    p{color:#cbd5e1;max-width:750px}
-    .btn{display:inline-block;margin-top:25px;padding:13px 24px;background:#0284c7;color:white;text-decoration:none;border-radius:8px;font-weight:bold}
-    .btn:hover{background:#0369a1}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:25px}
-    .card{background:#16243a;padding:25px;border-radius:12px;border:1px solid #263750}
-    .card h3{color:#38bdf8;margin-bottom:10px}
-    .card p{font-size:15px}
-    .contact a{color:#38bdf8;text-decoration:none}
-    footer{text-align:center;padding:25px;background:#111c30;color:#94a3b8}
-    @media(max-width:600px){header{flex-direction:column;gap:12px}nav a{margin:0 7px;font-size:12px}section{padding:55px 6%}}
+    :root{--bg:#071b17;--panel:#0d2922;--panel2:#10372c;--green:#42e6a4;--muted:#bfd4cb;--line:#245746}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#f7fffb;line-height:1.7}
+    a{color:inherit}
+    .wrap{width:min(1120px,88%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,27,23,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(66,230,164,.15)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:19px;font-weight:800;letter-spacing:1px;color:var(--green);text-decoration:none}
+    nav{display:flex;gap:22px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:#e4f3ec;font-size:14px}
+    nav a:hover{color:var(--green)}
+    .hero{padding:100px 0 90px;background:radial-gradient(ellipse at 80% 20%,rgba(39,137,99,.25),transparent 45%),linear-gradient(130deg,#071b17,#103b2d)}
+    .eyebrow{color:var(--green);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:18px 0;letter-spacing:-2px}
+    h1 span{color:var(--green)}
+    .intro{max-width:690px;color:var(--muted);font-size:18px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid var(--green);transition:.2s}
+    .primary{background:var(--green);color:#062219}
+    .secondary{color:var(--green)}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    section{padding:76px 0}
+    .alt{background:#0a241e}
+    .section-tag{color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:700}
+    h2{font-size:clamp(28px,4vw,40px);margin:8px 0 20px}
+    .lead{max-width:780px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+    .card{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:15px;transition:.2s}
+    .card:hover{transform:translateY(-4px);border-color:var(--green)}
+    .card h3{color:var(--green);font-size:19px;margin-bottom:9px}
+    .card p{color:var(--muted);font-size:14px}
+    .project-link{display:inline-block;margin-top:15px;color:var(--green);font-weight:700;text-decoration:none}
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:25px}
+    .contact-item{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:12px}
+    .contact-item small{display:block;color:#8eafa0;margin-bottom:4px}
+    .contact-item a{color:var(--green);text-decoration:none;overflow-wrap:anywhere}
+    footer{padding:26px 0;text-align:center;background:#04120f;color:#9db8ab;font-size:13px}
+    @media(max-width:700px){.nav{padding:14px 0;flex-direction:column;gap:10px}nav{justify-content:center;gap:14px}.hero{padding:76px 0}.intro{font-size:16px}section{padding:60px 0}}
   </style>
 </head>
 <body>
 <header>
-  <div class="logo">MOHAMMED GENA</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<section class="hero" id="home">
-  <span class="tag">WELCOME TO MY PORTFOLIO</span>
-  <h1>Hi, I'm Mohammed Gena.<br>
-  <span style="color:#38bdf8">Your Digital Freelancer.</span></h1>
-  <p>I help businesses and individuals grow through modern web development, professional writing, and accurate translation services.</p>
-  <a class="btn" href="#contact">Hire Me</a>
-</section>
-
-<section id="about">
-  <h2>About Me</h2>
-  <p>I am a dedicated freelancer passionate about technology, communication, and helping clients achieve their goals. I focus on delivering quality work, clear communication, and reliable service.</p>
-</section>
-
-<section id="services">
-  <h2>My Services</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Web Development</h3>
-      <p>Responsive, modern, and user-friendly websites for businesses and personal brands.</p>
-    </div>
-    <div class="card">
-      <h3>Copywriting</h3>
-      <p>Clear and engaging website content, product descriptions, and professional writing.</p>
-    </div>
-    <div class="card">
-      <h3>Translation</h3>
-      <p>English, Afaan Oromoo, and Amharic translation with attention to meaning and accuracy.</p>
-    </div>
+  <div class="wrap nav">
+    <a class="logo" href="#home">MOHAMMED GENA</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
   </div>
-</section>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <p class="eyebrow">Welcome to my portfolio</p>
+      <h1>Hi, I'm <span>Mohammed Gena.</span></h1>
+      <p class="intro">Software Developer · Web Designer · Copywriter</p>
+      <p class="intro" style="margin-top:14px">I build practical digital products, modern websites and clear content that help people and businesses move forward.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Hire Me</a>
+        <a class="btn secondary" href="#projects">Explore My Work</a>
+      </div>
+    </div>
+  </section>
 
-<section id="contact" class="contact">
-  <h2>Let's Work Together</h2>
-  <p>Have a project or need professional freelance support? Contact me today.</p>
-  <p style="margin-top:15px">Email: <a href="mailto:mohammedgena@gmail.com">mohammedgena@gmail.com</a></p>
-  <p>WhatsApp: <a href="https://wa.me/251712114999">+251 712 114 999</a></p>
-  <p>Upwork: <a href="https://www.upwork.com/freelancers/~012a927af19f49">Visit My Profile</a></p>
-  <p>Freelancer: <a href="https://www.freelancer.com/u/mohammed576">Visit My Profile</a></p>
-  <a class="btn" href="mailto:mohammedgena@gmail.com">Send Me an Email</a>
-</section>
+  <section id="about">
+    <div class="wrap">
+      <p class="section-tag">A little about me</p>
+      <h2>Turning ideas into useful digital experiences.</h2>
+      <p class="lead">I'm Mohammed Gena, a digital professional based in Ethiopia. I enjoy solving problems through software, creating responsive websites and writing helpful content. I value clear communication, reliable delivery and work that makes a real difference.</p>
+    </div>
+  </section>
 
-<footer>
-  <p>© 2026 Mohammed Gena. All Rights Reserved.</p>
-</footer>
+  <section class="alt" id="skills">
+    <div class="wrap">
+      <p class="section-tag">What I do</p><h2>Skills & Services</h2>
+      <div class="grid">
+        <article class="card"><h3>Software Development</h3><p>Practical web applications and digital solutions designed around real user needs.</p></article>
+        <article class="card"><h3>Web Design</h3><p>Clean, responsive and mobile-friendly websites for businesses and personal brands.</p></article>
+        <article class="card"><h3>Copywriting</h3><p>Engaging website copy, product descriptions and marketing content.</p></article>
+        <article class="card"><h3>Translation</h3><p>Careful translation between English, Afaan Oromoo and Amharic.</p></article>
+        <article class="card"><h3>Video Editing</h3><p>Clear, engaging video content for online platforms and businesses.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <p class="section-tag">Selected work</p><h2>Projects</h2>
+      <p class="lead">A few digital projects I have been building and developing.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>MILKISHOP</h3>
+          <p>An online marketplace project designed to make buying and selling easier for customers and sellers in Ethiopia.</p>
+          <a class="project-link" href="https://milki-marketplace-admin.vercel.app/" target="_blank" rel="noopener noreferrer">Visit MILKISHOP ↗</a>
+        </article>
+        <article class="card">
+          <h3>HELLO AI</h3>
+          <p>An AI-focused application project built to make digital assistance more accessible.</p>
+          <a class="project-link" href="https://muhammedgena.github.io/Hello-AI/" target="_blank" rel="noopener noreferrer">Visit HELLO AI ↗</a>
+        </article>
+        <article class="card">
+          <h3>GitHub Portfolio</h3>
+          <p>My public development work, experiments and ongoing projects.</p>
+          <a class="project-link" href="https://github.com/muhammedgena" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <p class="section-tag">Get in touch</p><h2>Let's Work Together</h2>
+      <p class="lead">Have a project, a business idea or need freelance support? I'd be glad to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-item"><small>Email</small><a href="mailto:mohammedgena@gmail.com">mohammedgena@gmail.com</a></div>
+        <div class="contact-item"><small>WhatsApp / Phone</small><a href="https://wa.me/251712114999" target="_blank" rel="noopener noreferrer">+251 712 114 999</a></div>
+        <div class="contact-item"><small>Upwork</small><a href="https://www.upwork.com/freelancers/~012a927af19f49" target="_blank" rel="noopener noreferrer">View Upwork Profile ↗</a></div>
+        <div class="contact-item"><small>Freelancer</small><a href="https://www.freelancer.com/u/mohammed576" target="_blank" rel="noopener noreferrer">View Freelancer Profile ↗</a></div>
+      </div>
+      <div class="actions"><a class="btn primary" href="mailto:mohammedgena@gmail.com">Send Me an Email</a><a class="btn secondary" href="https://wa.me/251712114999" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Mohammed Gena. All Rights Reserved. · Ethiopia</div></footer>
 </body>
 </html>

@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Mohammed Gena — software developer, web designer, copywriter and freelance professional based in Ethiopia.">
   <meta name="theme-color" content="#071b17">
+  <link rel="icon" type="image/svg+xml" href="assets/mohammed-gena-portfolio-icon.svg">
+  <link rel="apple-touch-icon" href="assets/mohammed-gena-portfolio-icon.svg">
   <title>Mohammed Gena | Professional Portfolio</title>
   <style>
     :root{--bg:#071b17;--panel:#0d2922;--panel2:#10372c;--green:#42e6a4;--muted:#bfd4cb;--line:#245746}
@@ -42,6 +44,14 @@
     .card h3{color:var(--green);font-size:19px;margin-bottom:9px}
     .card p{color:var(--muted);font-size:14px}
     .project-link{display:inline-block;margin-top:15px;color:var(--green);font-weight:700;text-decoration:none}
+
+    .hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px;margin-top:28px}
+    .hub-card{display:flex;align-items:center;gap:18px;background:linear-gradient(145deg,#10372c,#0b261f);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;transition:.2s}
+    .hub-card:hover{transform:translateY(-4px);border-color:var(--green)}
+    .hub-icon{width:82px;height:82px;flex:0 0 82px;border-radius:20px;box-shadow:0 8px 24px #0004}
+    .hub-card h3{color:var(--green);font-size:19px;margin-bottom:5px}
+    .hub-card p{color:var(--muted);font-size:13px}
+    .hub-card strong{display:inline-block;color:#f7fffb;font-size:12px;margin-top:8px}
     .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:25px}
     .contact-item{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:12px}
     .contact-item small{display:block;color:#8eafa0;margin-bottom:4px}
@@ -105,6 +115,17 @@
     </div>
   </section>
 
+
+  <section class="alt" id="websites">
+    <div class="wrap">
+      <p class="section-tag">My official websites</p><h2>Two Separate Websites</h2>
+      <p class="lead">Visit each website independently. MILKI DIJITAL WEBSITES is the digital services directory; Mohammed Gena Portfolio presents my personal work and professional profile.</p>
+      <div class="hub-grid">
+        <a class="hub-card" href="milki-digital.html"><img class="hub-icon" src="assets/milki-digital-icon.svg" alt="MILKI DIJITAL WEBSITES app icon"><span><h3>MILKI DIJITAL WEBSITES</h3><p>Explore the seven MILKI digital services and business promotion.</p><strong>Open MILKI website ↗</strong></span></a>
+        <a class="hub-card" href="index.html"><img class="hub-icon" src="assets/mohammed-gena-portfolio-icon.svg" alt="Mohammed Gena Portfolio app icon"><span><h3>MOHAMMED GENA PORTFOLIO</h3><p>Personal portfolio, skills, projects and contact information.</p><strong>Open Portfolio website ↗</strong></span></a>
+      </div>
+    </div>
+  </section>
   <section id="projects">
     <div class="wrap">
       <p class="section-tag">My digital work</p><h2>7 Websites & 7 Apps</h2>
